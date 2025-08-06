@@ -1,4 +1,3 @@
-function init(){
 
     // ! Exercise 1:
     // a. Use the `map()` method to iterate over the provided `nums` array
@@ -211,6 +210,5 @@ const adventurer = {
 
 // Your code here:
 console.log(adventurer.cat?.age)
-}
 
-document.addEventListener('DOMContentLoaded',init)
+
